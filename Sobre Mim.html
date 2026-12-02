@@ -11,26 +11,28 @@
         <h1>Sobre Mim</h1>
     </header>
     <main>
-        <p>A empresa <strong>Agro Certificadora</strong> começou suas atividades em janeiro de 2024,</p>
-        <p>e hoje trabalha com vários exportadores de café entre eles:</p>
-        <p><strong>Gardingo Trading, Tristão e Cia, e de Comércio exterio Copacafe Alpes.</strong></p>
-        <p>Nosso sistema oferece as melhores soluções para certificação de produtos agrícolas, assegurando qualidade e conformidade com normas internacionais.</p>
+        <div class="card-sobre">
+            <p>A empresa <strong>Agro Certificadora</strong> começou suas atividades em janeiro de 2024,</p>
+            <p>e hoje trabalha com vários exportadores de café entre eles:</p>
+            <p><strong>Gardingo Trading, Tristão e Cia, e de Comércio exterio Copacafe Alpes.</strong></p>
+            <p>Nosso sistema oferece as melhores soluções para certificação de produtos agrícolas, assegurando qualidade e conformidade com normas internacionais.</p>
 
-        <h2>Sua empresa no lugar certo!</h2>       
+            <h2>Sua empresa no lugar certo!</h2>       
+        </div>
 
         <div class="container">
             <h4>Quer saber mais? Entre em contato conosco:</h4>            
         </div>
         <form action="https://formsubmit.co/esperanca@esperanca-aduaneira.com.br" method="POST" class="form">
             <label for="Nome">Nome</label>
-            <input type="text" nome="Nome" id="nome"required>
+            <input type="text" name="Nome" id="nome" required>
             <label for="telefone">Telefone</label>
             <input type="tel" name="Telefone" id="Telefone" placeholder="(21)99999-9999" required pattern="\(\d{2}\) \d{4,5}-\d{4}">
             <textarea id="menssagem" name="menssagem" rows="5" cols="50" placeholder="Escreva Aqui" required></textarea>
-            <input type="hidden" nome="_next" value="html://http://127.0.0.1:5500/Obrigado.html"/>
-            <input type="hidden" nome="_captcha"value=" false"/>           
+            <input type="hidden" name="_next" value="html://http://127.0.0.1:5500/Obrigado.html"/>
+            <input type="hidden" name="_captcha" value=" false"/>           
             <button type="submit">Enviar</button>
-     </form>          
+        </form>          
     </main>
     <footer>
         <a href="Empresa Agro.html">Voltar</a>
