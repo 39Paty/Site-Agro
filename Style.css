@@ -1,102 +1,125 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap');
 
-body{   
+* {
     margin: 0;
     padding: 0;
-    box-sizing: content-box;
-    background-color: #f4f0ea;
-    font-family: Nunito Bold sans-serif;
+    box-sizing: border-box;
 }
- /*header*/
 
-header{
-    display: block;    
-    text-align: left;   
-    padding: 2rem;
-}
-main{
-    padding: 2rem;
+body {
+    background-color: #f4f0ea;
+    color: #2b2118;
+    font-family: 'Open Sans', sans-serif;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    gap: 2rem;    
 }
 
-footer{
-    background-color: #0c5f0c;
-    color: white;
+header {
+    background: linear-gradient(135deg, #094709 0%, #127812 100%);
+    color: #ffffff;
     text-align: center;
-    padding: 2rem;
-
-}
-
-section{
-    display: block; 
+    padding: 3rem 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    display: flex;
     flex-direction: column;
-    gap: 1rem;
-    text-align: center;
+    align-items: center;
+    gap: 0.6rem;
 }
 
-h1{
-    font-family: "Nunito Sans bold";
-    color: #000;
-    text-align: center;
-    font-size: 7rem;
-    font-style: normal;
+.sigla2 {
+    width: 130px;
+    height: auto;
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 50%;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    margin-bottom: 0.5rem;
+}
+
+header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.sigla {
+    height: 45px;
+    width: auto;
+    vertical-align: middle;
+}
+
+header h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #d4edd4;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1.5rem;
+}
+
+.menu-principal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+.menu-principal a {
+    background-color: #ffffff;
+    color: #0c5f0c;
+    border: 2px solid #0c5f0c;
+    font-family: 'Montserrat', sans-serif;
     font-weight: 700;
-    line-height: normal;
-}
-
-h2{
-    color: #000;
-    font-family: "Nunito Sans extraLigth";
-    font-size: 4rem;
-    text-align: center;
-    font-style: normal;
-    font-weight: 200;
-    line-height: normal;
-}
-
-a{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-color: #0c5f0c;
-    color: white;
-    padding: 14px 25px;
-    text-align: center;
+    font-size: 1.15rem;
     text-decoration: none;
-    display: inline-block;
-    margin: 1,5rem;
-    
+    padding: 1.4rem 2.8rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(12, 95, 12, 0.1);
+    transition: all 0.3s ease;
+    min-width: 260px;
+    text-align: center;
 }
-a:hover{
+
+.menu-principal a:hover {
     background-color: #0c5f0c;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(12, 95, 12, 0.25);
 }
 
-sigla2{
-    width: 10rem;
-    text-align: left;
-}
-
-sigla{
-    width: 3rem;
-   
-}
-
-h3{
-    color: white;
-    font-family: "Nunito Sans extraLigth";
-    font-size: 2rem;
+footer {
+    background-color: #1f1712;
+    color: #e8e2d9;
     text-align: center;
-    font-style: normal;
-    font-weight: 200;
-    line-height: normal;
+    padding: 2.2rem 1.5rem;
+    border-top: 4px solid #0c5f0c;
 }
 
-p{
-    color: white;
-    font-family: "Nunito Sans extraLigth";
-    font-size: 1,5rem;
-    text-align: center;
-    font-style: normal;
-    font-weight: 200;
-    line-height: normal;
+footer h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: #c7bfb5;
+    margin: 0.3rem 0;
 }
